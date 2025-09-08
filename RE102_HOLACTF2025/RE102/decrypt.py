@@ -9,9 +9,4 @@ ciphertext = bytes.fromhex(enc_hex)
 cipher = AES.new(key, AES.MODE_CBC, IV)
 pt = cipher.decrypt(ciphertext)
 
-a = 12
-a = a << 2
-
-print(a)
-
 print(pt.hex())
